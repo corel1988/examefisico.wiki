@@ -1,4 +1,4 @@
-BEG, hidratado, anictérico, afebril, acianótico, eupneico em ar ambiente, mucosas úmidas e normocoradas
+``BEG, hidratado, anictérico, afebril, acianótico, eupneico em ar ambiente, mucosas úmidas e normocoradas
 
 ORO: Sem alterações patológicas 
 OTO: Membranas timpânicas translucidas bilateralmente
@@ -7,4 +7,4 @@ AC: BRNF em 2 tempos, sem sopros, e boa perfusão TEC <3s
 ABD: Plano, flácido, depressivo, normotenso, RH presentes, sem dor na palpação superficial e profunda, sem presença de visceromegalias e sim sinais de irritação peritoneal
 EXTREMIDADES: Pele integra, sem presença de edemas 
 NEUROLÓGICO: Alerta, Ativo, reativo, Glasgow 15, pupilas isofoto-reagentes, sem sinais meníngeos
-Não palpo linfonodos   
+Não palpo linfonodos   ``
